@@ -1,0 +1,14 @@
+{
+  "name": "doa-llm-detection-system",
+  "version": "1.0.0",
+  "description": "DOA-Enhanced Hybrid Framework for Detecting LLM Generated Content",
+  "scripts": {
+    "server": "cd server && npm start",
+    "client": "cd client && npm start",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "start": "concurrently --kill-others-on-fail \"npm run server\" \"npm run client\""
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
